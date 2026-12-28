@@ -11,7 +11,7 @@ imagePosition: "70% center"
 
 Happy holidays! Our gift this year is the **[YAMS Live Tuner](https://tuning.yassrobotics.com)**.
 
-It's a web page that connects to your robot, or to your robot code running in simulation, and tunes YAMS elevators, arms, pivots and flywheels while they run. Nothing to install: open it in Chrome or Edge, connect, and follow the steps.
+It's a web page that connects to your robot, or to your robot code running in simulation, and tunes YAMS elevators, arms, pivots and flywheels while they run. Nothing to install: open it in any browser, connect, and follow the steps.
 
 We built it for two jobs:
 
