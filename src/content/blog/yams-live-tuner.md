@@ -30,6 +30,24 @@ The demo bar stands in for the Driver Station: pick the mode, enable and disable
 
 That makes the demo a good place to learn the tuner, and tuning itself, before you work on your own robot.
 
+## It runs anywhere
+
+The tuner is a web page, so it runs on anything with a browser: a laptop, a tablet, a phone, a TV or a classroom smartboard. It isn't a read-only view on the small screens either. Every screen can pick mechanisms, edit gains and send setpoints.
+
+On a foldable phone, side by side with the YAMS docs:
+
+![The YAMS docs and the YAMS Live Tuner open side by side on a foldable phone](../../assets/blog/yams-live-tuner/runs-anywhere-phone.jpg)
+
+On a TV, tuning the demo shooter:
+
+![The YAMS Live Tuner on a living room TV, with the demo shooter's velocity and current on the telemetry graph](../../assets/blog/yams-live-tuner/runs-anywhere-tv.jpg)
+
+And on a smartboard, where a student drives the demo arm by touch:
+
+![A student reaches up to a classroom smartboard running the YAMS Live Tuner's demo, with the arm's position on the telemetry graph](../../assets/blog/yams-live-tuner/runs-anywhere-smartboard.jpg)
+
+A big screen makes it easy to teach a whole team at once: everyone watches the graph while one person tunes.
+
 ## Set up a new mechanism
 
 The tuner walks you through five steps, and nothing moves until you finish the first two:
