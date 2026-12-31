@@ -64,7 +64,7 @@ export const projects = [
 		docs: "https://github.com/Yet-Another-Software-Suite/YAPS/blob/main/docs/documentation/README.md",
 		github: "https://github.com/Yet-Another-Software-Suite/YAPS",
 		vendordep: {
-			version: "0.11.0",
+			version: "0.12.0",
 			url: "https://yet-another-software-suite.github.io/YAPS/vendordeps/YAPS.json",
 		},
 		ledColor: "var(--color-yaps)",
